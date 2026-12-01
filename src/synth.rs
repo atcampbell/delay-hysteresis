@@ -21,6 +21,9 @@ impl Synth {
         if let Some(dt) = params.get("dt") {
             self.channel.set_dt(dt);
         }
+        if let Some(delay_ms) = params.get("delay_ms") {
+            self.channel.set_delay_ms(delay_ms);
+        }
     }
 
     pub fn process(&mut self, writer: &mut PointWriter) -> f32 {
