@@ -1,4 +1,3 @@
-/// A single-sample click repeated at a fixed interval, for testing.
 pub struct Impulse {
     period_samps: usize,
     counter: usize,
