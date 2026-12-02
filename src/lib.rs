@@ -9,3 +9,4 @@ mod dc_block;
 mod impulse;
 mod comb_filter;
 mod delay_line;
+mod comb_enharmonic;

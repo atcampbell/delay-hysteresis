@@ -16,6 +16,31 @@
             <input id="delay_ms" data-param="delay_ms" type="range" min="1" max="250" step="1" value="150" />
             <span id="delay_ms-value">150</span> ms
         </div>
+        <div>
+            <label for="comb_feedback">comb feedback (c)</label>
+            <input id="comb_feedback" data-param="comb_feedback" type="range" min="-1" max="1" step="0.01" value="0.99" />
+            <span id="comb_feedback-value">0.99</span>
+        </div>
+        <div>
+            <label for="allpass_coef">allpass coef (k)</label>
+            <input id="allpass_coef" data-param="allpass_coef" type="range" min="-1" max="1" step="0.01" value="0.99" />
+            <span id="allpass_coef-value">0.99</span>
+        </div>
+        <div>
+            <label for="direct_gain">direct gain (g)</label>
+            <input id="direct_gain" data-param="direct_gain" type="range" min="0" max="1" step="0.01" value="0.99" />
+            <span id="direct_gain-value">0.99</span>
+        </div>
+        <div>
+            <label for="comb_delay_samps">comb delay (N)</label>
+            <input id="comb_delay_samps" data-param="comb_delay_samps" type="range" min="1" max="1000" step="0.1" value="40" />
+            <span id="comb_delay_samps-value">40</span> samples
+        </div>
+        <div>
+            <label for="allpass_delay_samps">allpass delay (M)</label>
+            <input id="allpass_delay_samps" data-param="allpass_delay_samps" type="range" min="1" max="1000" step="0.1" value="1" />
+            <span id="allpass_delay_samps-value">1</span> samples
+        </div>
         <canvas id="scope" width="500" height="500" style="background: #000"></canvas>
     </body>
 </html>
