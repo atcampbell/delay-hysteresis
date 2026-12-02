@@ -31,7 +31,10 @@ impl Channel {
         // self.delay.process(self.impulse.process())
 
 
-        self.comber.process(self.impulse.process())
+        // self.comber.process(self.impulse.process())
+        self.comber.process(self.lorenz.x() * LORENZ_SCALE)
+
+        
         // self.comb.process(self.impulse.process())
         // self.comb.process(self.lorenz.x() * LORENZ_SCALE)
     }
